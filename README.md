@@ -1,2 +1,13 @@
 # Phishing-Stimulation-Campaign-
-I used KnowBe4 application to stimulate a phishing email campaign. This is to know how  much employees  can easily recognized a phishing email from other email
+Purpose of the Campaign
+.To assess employees’ awareness of phishing threats and evaluate their ability to identify and respond to suspicious emails in a controlled environment.
+
+Gains 
+.Identified security awareness gaps and high-risk behaviors
+.Measured user susceptibility to phishing attempts
+.Improved incident reporting and response readiness
+
+Benefits
+•	Reduced risk of real phishing attacks
+•	Strengthened overall cybersecurity posture
+•	Enhanced employee awareness and vigilance
